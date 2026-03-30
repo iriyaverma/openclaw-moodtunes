@@ -1,0 +1,40 @@
+{
+  "name": "openclaw-moodtunes",
+  "version": "1.0.0",
+  "description": "Tell OpenClaw your mood and get music recommendations — maps emotions to Spotify genres, energy, and vibes.",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.3.24-beta.2",
+      "minGatewayVersion": "2026.3.24-beta.2"
+    },
+    "build": {
+      "openclawVersion": "2026.3.24-beta.2",
+      "pluginSdkVersion": "2026.3.24-beta.2"
+    }
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  },
+  "devDependencies": {
+    "@sinclair/typebox": "^0.34.49",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.2"
+  },
+  "keywords": [
+    "openclaw",
+    "plugin",
+    "music",
+    "mood",
+    "spotify",
+    "recommendations"
+  ],
+  "license": "MIT"
+}

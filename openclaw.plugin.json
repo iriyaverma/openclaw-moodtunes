@@ -1,0 +1,25 @@
+{
+  "id": "moodtunes",
+  "name": "MoodTunes",
+  "description": "Tell OpenClaw your mood and get Spotify music recommendations — maps emotions to genres, energy, and vibes.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "spotifyClientId": {
+        "type": "string",
+        "description": "Spotify API Client ID (from developer.spotify.com)"
+      },
+      "spotifyClientSecret": {
+        "type": "string",
+        "description": "Spotify API Client Secret"
+      },
+      "defaultTrackCount": {
+        "type": "number",
+        "description": "Default number of tracks to recommend (default: 5)",
+        "minimum": 1,
+        "maximum": 20
+      }
+    }
+  }
+}
